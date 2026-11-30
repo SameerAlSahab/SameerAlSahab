@@ -83,7 +83,7 @@ I'm still learning, still experimenting, and still making mistakes. That's part 
 <table align="center">
 <tr>
 <td align="center" valign="middle">
-  <a href="https://www.githubstats.tech"><img alt="SameerAlSahab's GitHub Stats" src="https://www.githubstats.tech/api/card?username=SameerAlSahab&theme=obsidian&size=small&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=0&show_issues=0&show_contributed=0&show_year=1&show_top_repo=1&show_profile=1&show_top_percent=1&contrib_stars=1" /></a>
+<a href="https://www.githubstats.tech"><img alt="SameerAlSahab's GitHub Stats" src="https://www.githubstats.tech/api/card?username=SameerAlSahab&theme=radical&size=small&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=1&show_issues=0&show_contributed=1&show_year=0&show_top_repo=0&show_profile=1&show_top_percent=1&contrib_stars=1" /></a>
 </td>
 <td align="center" valign="middle">
   <a href="https://gitranks.com/profile/SameerAlSahab"><img alt="Global rank" src="https://gitranks.com/badge/user/SameerAlSahab/rank.svg" /></a>
