@@ -13,23 +13,34 @@ Open source is where I spend most of my time. I build meaningful tools, firmware
 </p>
 
 <div align="center">
-
-<p>
-  <a href="https://github.com/SameerAlSahab"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://www.sameeralsahab.me"><img src="https://img.shields.io/badge/Website-FF4500?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
-  <a href="mailto:sameeralsahab@proton.me"><img src="https://img.shields.io/badge/Proton_Mail-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white" /></a>
-  <a href="https://xdaforums.com/m/sameer-al-sahab.12550923/"><img src="https://img.shields.io/badge/XDA_Forums-F59100?style=for-the-badge&logo=xda-developers&logoColor=white" /></a>
-  <a href="https://www.youtube.com/@sameeralsahab"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
-  <a href="https://t.me/astroromofficial">
-    <img src="https://img.shields.io/badge/ASTRO_DEVELOPERS-5865F2?style=for-the-badge&logo=telegram&logoColor=white" />
-  </a>
-  <a href="https://t.me/IshiharaROM">
-    <img src="https://img.shields.io/badge/ISHI_DEVS_(DEPRECATED)-FF1493?style=for-the-badge&logo=telegram&logoColor=white" />
-  </a>
-  <a href="https://t.me/apcports2">
-    <img src="https://img.shields.io/badge/ANDROID_PORTS_CLOUD-146C43?style=for-the-badge&logo=android&logoColor=white" />
-  </a>
-</p>
+  <p>
+    <a href="https://github.com/SameerAlSahab">
+      <img src="https://img.shields.io/badge/GitHub-141414?style=flat-square&logo=github&logoColor=E5E5E5" alt="GitHub" />
+    </a>
+    <a href="https://www.sameeralsahab.me">
+      <img src="https://img.shields.io/badge/Website-141414?style=flat-square&logo=googlechrome&logoColor=E5E5E5" alt="Website" />
+    </a>
+    <a href="mailto:sameeralsahab@proton.me">
+      <img src="https://img.shields.io/badge/Proton_Mail-141414?style=flat-square&logo=protonmail&logoColor=E5E5E5" alt="Proton Mail" />
+    </a>
+    <a href="https://xdaforums.com/m/sameer-al-sahab.12550923/">
+      <img src="https://img.shields.io/badge/XDA_Forums-141414?style=flat-square&logo=xda-developers&logoColor=E5E5E5" alt="XDA Forums" />
+    </a>
+    <a href="https://www.youtube.com/@sameeralsahab">
+      <img src="https://img.shields.io/badge/YouTube-141414?style=flat-square&logo=youtube&logoColor=E5E5E5" alt="YouTube" />
+    </a>
+  </p>
+  <p>
+    <a href="https://t.me/astroromofficial">
+      <img src="https://img.shields.io/badge/ASTRO_DEVELOPERS-6E1616?style=flat-square&logo=telegram&logoColor=F3F4F6" alt="Astro Developers" />
+    </a>
+    <a href="https://t.me/apcports2">
+      <img src="https://img.shields.io/badge/ANDROID_PORTS_CLOUD-6E1616?style=flat-square&logo=android&logoColor=F3F4F6" alt="Android Ports Cloud" />
+    </a>
+    <a href="https://t.me/IshiharaROM">
+      <img src="https://img.shields.io/badge/ISHI_DEVS_(DEPRECATED)-262626?style=flat-square&logo=telegram&logoColor=737373" alt="Ishi Devs Deprecated" />
+    </a>
+  </p>
 </div>
 
 
@@ -38,7 +49,7 @@ Open source is where I spend most of my time. I build meaningful tools, firmware
 <table align="center">
 <tr>
 <td align="center" valign="middle">
-<a href="https://www.githubstats.tech"><img alt="SameerAlSahab's GitHub Stats" src="https://www.githubstats.tech/api/card?username=SameerAlSahab&theme=radical&size=small&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=1&show_issues=0&show_contributed=1&show_year=0&show_top_repo=0&show_profile=1&show_top_percent=1&contrib_stars=1" /></a>
+<a href="https://www.githubstats.tech"><img alt="SameerAlSahab's GitHub Stats" src="https://www.githubstats.tech/api/card?username=SameerAlSahab&theme=synthwave-neon&size=small&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=0&show_issues=1&show_contributed=1&show_year=0&show_top_repo=0&show_profile=1&show_top_percent=1&contrib_stars=1" /></a>
 </td>
 <td align="center" valign="middle">
   <a href="https://gitranks.com/profile/SameerAlSahab"><img alt="Global rank" src="https://gitranks.com/badge/user/SameerAlSahab/rank.svg" /></a>
