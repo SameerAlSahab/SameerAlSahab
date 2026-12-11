@@ -49,14 +49,14 @@ Open source is where I spend most of my time. I build meaningful tools, firmware
 <table align="center">
 <tr>
 <td align="center" valign="middle">
-<a href="https://www.githubstats.tech"><img alt="SameerAlSahab's GitHub Stats" src="https://www.githubstats.tech/api/card?username=SameerAlSahab&theme=synthwave-neon&size=small&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=0&show_issues=1&show_contributed=1&show_year=0&show_top_repo=0&show_profile=1&show_top_percent=1&contrib_stars=1" /></a>
+<a href="https://www.githubstats.tech"><img alt="SameerAlSahab's GitHub Stats" src="https://www.githubstats.tech/api/card?username=SameerAlSahab&theme=matrix&size=default&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=0&show_issues=1&show_contributed=1&show_year=0&show_top_repo=0&show_profile=1&show_top_percent=1&contrib_stars=1" /></a>
 </td>
 <td align="center" valign="middle">
   <a href="https://gitranks.com/profile/SameerAlSahab"><img alt="Global rank" src="https://gitranks.com/badge/user/SameerAlSahab/rank.svg" /></a>
   <br>
   <a href="https://gitranks.com/profile/SameerAlSahab/country"><img alt="Bangladesh rank" src="https://gitranks.com/badge/user/SameerAlSahab/rank.svg?scope=country" /></a>
   <br><br>
-  <img src="https://komarev.com/ghpvc/?username=SameerAlSahab&label=Profile+views&color=ff1493&style=flat-square" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=SameerAlSahab&label=PROFILE+VIEWS&color=5c1111&style=for-the-badge" alt="Profile views" />
 </td>
 </tr>
 </table>
