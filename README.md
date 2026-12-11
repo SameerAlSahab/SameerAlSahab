@@ -1,55 +1,10 @@
-<p align="center">
-  <a href="https://www.sameeralsahab.me/">
-    <img
-      src="https://github.com/SameerAlSahab/SameerAlSahab/raw/2026-undergraduate/readme-res/git_footer.jpg"
-      alt="Sameer Al Sahab Footer"
-      height="165" />
-  </a>
-</p>
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=FF1493&center=true&vCenter=true&width=800&lines=Android+%2F+AOSP+ROM+Developer+%E2%9A%A1;Hardware+Security+%26+Reverse+Engineering+%F0%9F%91%A8%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB;Welcome+to+my+mad+world%21+%F0%9F%92%8E" alt="Typing animation" />
-</p>
-
 
 ## Hey there 👋
 
-Nice to meet you. I'm **Sameer Al Sahab** (/saˈmiɾ al saˈhab/) — a Computer Science undergraduate at **East West University, Bangladesh**. Yes, another CSE student. No, I don't believe installing Arch Linux automatically makes someone a better developer. *(Although... btw.)*
-
-<details>
-<summary><b>philosophy.md // Click to read more about my philosophy</b></summary>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
-
-I enjoy understanding how software works under the surface.
-
-I believe good software should be **useful, reliable, and open**. Not software that depends on endless workarounds, unnecessary complexity, or a hundred dependencies to accomplish something simple.
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
-
-</details>
-
-<details>
-<summary><b>whoami</b></summary>
-
-```text
-               /\                 SameerAlSahab@github
-      /\      /  \      /\        ────────────────────
-     /  \    /    \    /  \       Name: Sameer Al Sahab
-    /    \  /  /\  \  /    \      Kernel: 7.2.2-1
-   /  /\  \/  /  \  \/  /\  \     Birth Date: 22 May 2006
-  /  /  \    /    \    /  \  \    Body Count: 0
- /__/____\__/______\__/____\__\   Uptime: 1.5y
-```
-
-</details>
-Open source is where I spend most of my time. I build Android tools, firmware projects, Linux utilities, and automation scripts because sharing knowledge is more meaningful than keeping it locked away.
+Nice to meet you. I'm **Sameer Al Sahab** (/saˈmiɾ al saˈhab/) — a Computer Science undergraduate at **East West University, Bangladesh**. Yes, another CSE student.
 
 
-I'm still learning, still experimenting, and still making mistakes. That's part of the journey.
-
-**Think. Code. Reverse. Evolve.**
-
-
+Open source is where I spend most of my time. I build meaningful tools, firmware projects, Android, Windows and Linux utilities, and automation scripts because sharing knowledge is more meaningful than keeping it locked away.
 
 
 <h2>Let's connect? 🤝</h2>
