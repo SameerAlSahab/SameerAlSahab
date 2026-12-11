@@ -15,30 +15,30 @@ Open source is where I spend most of my time. I build meaningful tools, firmware
 <div align="center">
   <p>
     <a href="https://github.com/SameerAlSahab">
-      <img src="https://img.shields.io/badge/GitHub-141414?style=flat-square&logo=github&logoColor=E5E5E5" alt="GitHub" />
+      <img src="https://img.shields.io/badge/GITHUB-111111?style=for-the-badge&logo=github&logoColor=E5E5E5" alt="GitHub" />
     </a>
     <a href="https://www.sameeralsahab.me">
-      <img src="https://img.shields.io/badge/Website-141414?style=flat-square&logo=googlechrome&logoColor=E5E5E5" alt="Website" />
+      <img src="https://img.shields.io/badge/WEBSITE-111111?style=for-the-badge&logo=googlechrome&logoColor=E5E5E5" alt="Website" />
     </a>
     <a href="mailto:sameeralsahab@proton.me">
-      <img src="https://img.shields.io/badge/Proton_Mail-141414?style=flat-square&logo=protonmail&logoColor=E5E5E5" alt="Proton Mail" />
+      <img src="https://img.shields.io/badge/PROTON_MAIL-111111?style=for-the-badge&logo=protonmail&logoColor=E5E5E5" alt="Proton Mail" />
     </a>
     <a href="https://xdaforums.com/m/sameer-al-sahab.12550923/">
-      <img src="https://img.shields.io/badge/XDA_Forums-141414?style=flat-square&logo=xda-developers&logoColor=E5E5E5" alt="XDA Forums" />
+      <img src="https://img.shields.io/badge/XDA_FORUMS-111111?style=for-the-badge&logo=xda-developers&logoColor=E5E5E5" alt="XDA Forums" />
     </a>
     <a href="https://www.youtube.com/@sameeralsahab">
-      <img src="https://img.shields.io/badge/YouTube-141414?style=flat-square&logo=youtube&logoColor=E5E5E5" alt="YouTube" />
+      <img src="https://img.shields.io/badge/YOUTUBE-111111?style=for-the-badge&logo=youtube&logoColor=E5E5E5" alt="YouTube" />
     </a>
   </p>
   <p>
     <a href="https://t.me/astroromofficial">
-      <img src="https://img.shields.io/badge/ASTRO_DEVELOPERS-6E1616?style=flat-square&logo=telegram&logoColor=F3F4F6" alt="Astro Developers" />
+      <img src="https://img.shields.io/badge/ASTRO_DEVELOPERS-5C1111?style=for-the-badge&logo=telegram&logoColor=E5E5E5" alt="Astro Developers" />
     </a>
     <a href="https://t.me/apcports2">
-      <img src="https://img.shields.io/badge/ANDROID_PORTS_CLOUD-6E1616?style=flat-square&logo=android&logoColor=F3F4F6" alt="Android Ports Cloud" />
+      <img src="https://img.shields.io/badge/ANDROID_PORTS_CLOUD-5C1111?style=for-the-badge&logo=android&logoColor=E5E5E5" alt="Android Ports Cloud" />
     </a>
     <a href="https://t.me/IshiharaROM">
-      <img src="https://img.shields.io/badge/ISHI_DEVS_(DEPRECATED)-262626?style=flat-square&logo=telegram&logoColor=737373" alt="Ishi Devs Deprecated" />
+      <img src="https://img.shields.io/badge/ISHI_DEVS_(DEPRECATED)-1F1F1F?style=for-the-badge&logo=telegram&logoColor=6B7280" alt="Ishi Devs Deprecated" />
     </a>
   </p>
 </div>
@@ -60,7 +60,6 @@ Open source is where I spend most of my time. I build meaningful tools, firmware
 </td>
 </tr>
 </table>
-
 
 
 
@@ -173,14 +172,12 @@ Open source is where I spend most of my time. I build meaningful tools, firmware
 </tr>
 </table>
 
-*And more (not listed here)*
+*And more....*
 
 ##
 That was a little bit about myself. Btw I do a lot more stuff in my own world.
 
 
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
 
 
 // TODO: I will add some new projects soooon!
