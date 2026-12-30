@@ -1,10 +1,15 @@
 
-## Hey there 👋
+## ٱلسَّلَامُ عَلَيْكُمْ 👋
 
-Nice to meet you. I'm **Sameer Al Sahab** (/saˈmiɾ al saˈhab/) — a Computer Science undergraduate at **East West University, Bangladesh**. Yes, another CSE student.
+Nice to meet you. I'm **Sameer Al Sahab** (/saˈmiɾ al saˈhab/) — a Computer Science undergraduate at **East West University, Bangladesh**. Yes, another CSE student. I don't believe, Arch makes you a good developer. <u>Although, it does, btw!</u>
 
 
 Open source is where I spend most of my time. I build meaningful tools, firmware projects, Android, Windows and Linux utilities, and automation scripts because sharing knowledge is more meaningful than keeping it locked away.
+
+
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</div>
 
 
 <h2>Let's connect? 🤝</h2>
@@ -44,6 +49,11 @@ Open source is where I spend most of my time. I build meaningful tools, firmware
 </div>
 
 
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</div>
+
+
 <h2>Analytics ⚙️</h2>
 
 <table align="center">
@@ -61,6 +71,10 @@ Open source is where I spend most of my time. I build meaningful tools, firmware
 </tr>
 </table>
 
+
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</div>
 
 
 ## Projects🛠️
@@ -177,6 +191,10 @@ Open source is where I spend most of my time. I build meaningful tools, firmware
 ##
 That was a little bit about myself. Btw I do a lot more stuff in my own world.
 
+
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</div>
 
 
 
