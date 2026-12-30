@@ -1,18 +1,27 @@
-
 ## ٱلسَّلَامُ عَلَيْكُمْ 👋
 
-Nice to meet you. I'm **Sameer Al Sahab** (/saˈmiɾ al saˈhab/) — a Computer Science undergraduate at **East West University, Bangladesh**. Yes, another CSE student. I don't believe, Arch makes you a good developer. <u>Although, it does, btw!</u>
+<p align="center">
+  <a href="https://www.sameeralsahab.me/">
+    <img
+      src="https://github.com/SameerAlSahab/SameerAlSahab/raw/2026-undergraduate/readme-res/git_footer.jpg"
+      alt="Sameer Al Sahab Footer"
+      height="165" />
+  </a>
+</p>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=FF1493&center=true&vCenter=true&width=800&lines=Android+%2F+AOSP+ROM+%26+Firmware+Developer+%E2%9A%A1;Hardware+Security+%26+Reverse+Engineering+%F0%9F%91%A8%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB;Bringing+macOS+to+Every+Machine+%C2%B7+XNU+%26+OpenCore+Development;Welcome+to+my+mad+world%21+%F0%9F%92%8E" alt="Typing animation" />
+</p>
+
+Nice to meet you. I'm **Sameer Al Sahab** (/saˈmiɾ al saˈhab/) — a Computer Science undergraduate at **East West University, Bangladesh**. Yes, another CSE student. I don't believe Arch makes you a good developer. <u>Although, it does, btw!</u>
 
 Open source is where I spend most of my time. I build meaningful tools, firmware projects, Android, Windows and Linux utilities, and automation scripts because sharing knowledge is more meaningful than keeping it locked away.
-
 
 <div align="center">
   <img src="./assets/divider.svg" width="100%" alt="" />
 </div>
 
-
-<h2>Let's connect? 🤝</h2>
+<h2 align="center">Let's connect? 🤝</h2>
 <p align="center">
   <s>Don't DM me, I am pretty busy.</s> Just kidding, you thought that! I'm always free. Feel free to reach out!
 </p>
@@ -48,38 +57,44 @@ Open source is where I spend most of my time. I build meaningful tools, firmware
   </p>
 </div>
 
-
 <div align="center">
   <img src="./assets/divider.svg" width="100%" alt="" />
 </div>
 
+<h2 align="center">Analytics ⚙️</h2>
 
-<h2>Analytics ⚙️</h2>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=SameerAlSahab&label=PROFILE+VIEWS&color=5c1111&style=for-the-badge" alt="Profile views" />
+</p>
 
 <table align="center">
 <tr>
 <td align="center" valign="middle">
-<a href="https://www.githubstats.tech"><img alt="SameerAlSahab's GitHub Stats" src="https://www.githubstats.tech/api/card?username=SameerAlSahab&theme=matrix&size=default&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=0&show_issues=1&show_contributed=1&show_year=0&show_top_repo=0&show_profile=1&show_top_percent=1&contrib_stars=1" /></a>
+<a href="https://www.githubstats.tech"><img alt="SameerAlSahab's GitHub Stats" src="https://www.githubstats.tech/api/card?username=SameerAlSahab&theme=retro-synth&size=small&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=1&show_issues=0&show_contributed=0&show_year=0&show_top_repo=0&show_profile=1&show_top_percent=1&contrib_stars=1" /></a>
 </td>
 <td align="center" valign="middle">
-  <a href="https://gitranks.com/profile/SameerAlSahab"><img alt="Global rank" src="https://gitranks.com/badge/user/SameerAlSahab/rank.svg" /></a>
-  <br>
-  <a href="https://gitranks.com/profile/SameerAlSahab/country"><img alt="Bangladesh rank" src="https://gitranks.com/badge/user/SameerAlSahab/rank.svg?scope=country" /></a>
-  <br><br>
-<img src="https://komarev.com/ghpvc/?username=SameerAlSahab&label=PROFILE+VIEWS&color=5c1111&style=for-the-badge" alt="Profile views" />
+<a href="https://gitranks.com/profile/SameerAlSahab"><img alt="Global rank" src="https://gitranks.com/badge/user/SameerAlSahab/rank.svg" /></a>
+<br>
+<a href="https://gitranks.com/profile/SameerAlSahab/country"><img alt="Bangladesh rank" src="https://gitranks.com/badge/user/SameerAlSahab/rank.svg?scope=country" /></a>
 </td>
 </tr>
 </table>
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SameerAlSahab/SameerAlSahab/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SameerAlSahab/SameerAlSahab/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/SameerAlSahab/SameerAlSahab/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</div>
 
 <div align="center">
   <img src="./assets/divider.svg" width="100%" alt="" />
 </div>
 
-
 ## Projects🛠️
 
-## Cybersecurity, Networks and Microcontrollers
+### Cybersecurity, Networks and Microcontrollers
 
 <table width="820" cellpadding="10" cellspacing="0" border="1">
 <colgroup>
@@ -92,12 +107,11 @@ Open source is where I spend most of my time. I build meaningful tools, firmware
 </tr>
 <tr>
 <td><a href="https://github.com/SameerAlSahab/META-Verse">META-Verse</a></td>
-<td>A modern Payload for newer Android devices (Tested in Galaxy S24 Ultra) that pulls out personal files like photos, contacts, mails, sms and more from false victim's phone. (Showcase Educational demonstration)</td>
+<td>A modern payload for newer Android devices (tested on Galaxy S24 Ultra) that pulls personal files like photos, contacts, mail, and SMS from a victim device. (Showcase / educational demonstration)</td>
 </tr>
 </table>
 
-
-## Android, AOSP & Samsung ROMs [⚡200K+ users worldwide]
+### Android, AOSP & Samsung ROMs [⚡200K+ users worldwide]
 
 <table width="820" cellpadding="10" cellspacing="0" border="1">
 <colgroup>
@@ -117,13 +131,12 @@ Open source is where I spend most of my time. I build meaningful tools, firmware
 <td>Full OneUI 8 port with Galaxy AI features for the Galaxy S20 series.</td>
 </tr>
 <tr>
-<td><a href="https://xdaforums.com/t/rom-16-oneui8-snapdragon-astrorom-2-1-spring-for-galaxy-s21-series.4801407/">AstroROM OneUI 8 For S21 Series</a></td>
-<td>Galaxy S25 Ultra features ported to the Galaxy S21 Series.</td>
+<td><a href="https://xdaforums.com/t/rom-16-oneui8-snapdragon-astrorom-2-1-spring-for-galaxy-s21-series.4801407/">AstroROM OneUI 8 for S21 Series</a></td>
+<td>Galaxy S25 Ultra features ported to the Galaxy S21 series.</td>
 </tr>
 </table>
 
-
-## Automation 
+### Automation
 
 <table width="820" cellpadding="10" cellspacing="0" border="1">
 <colgroup>
@@ -131,7 +144,7 @@ Open source is where I spend most of my time. I build meaningful tools, firmware
 </colgroup>
 <tr><th align="left">Project</th><th align="left">Description</th></tr>
 <tr>
-<td><a href="https://github.com/SameerAlSahab/ProjectAstro">ProjectAstro [Script based ROM Builder]</a></td>
+<td><a href="https://github.com/SameerAlSahab/ProjectAstro">ProjectAstro [Script-based ROM Builder]</a></td>
 <td>Script-based ROM patcher. Downloads firmware, applies OTA, patches, and builds a flashable zip for supported devices.</td>
 </tr>
 <tr>
@@ -140,9 +153,7 @@ Open source is where I spend most of my time. I build meaningful tools, firmware
 </tr>
 </table>
 
-
-
-## Side Projects 
+### Side Projects
 
 <table width="820" cellpadding="10" cellspacing="0" border="1">
 <colgroup>
@@ -150,26 +161,24 @@ Open source is where I spend most of my time. I build meaningful tools, firmware
 </colgroup>
 <tr><th align="left">Project</th><th align="left">Description</th></tr>
 <tr>
-<td><a href="https://github.com/SameerAlSahab/HP-Elitebook-1030-G2-X360-Hackingtosh-EFI">The poor student's Macbook</a></td>
-<td>Full stable MacOS (Catalina to Tahoe) with everything working on a cheap HP Laptop with the performance similar to MacBook Air 2019.</td>
+<td><a href="https://github.com/SameerAlSahab/HP-Elitebook-1030-G2-X360-Hackingtosh-EFI">The Poor Student's MacBook</a></td>
+<td>Full stable macOS (Catalina to Tahoe) with everything working on a cheap HP laptop, with performance similar to a MacBook Air 2019.</td>
 </tr>
 <tr>
-<td><a href="https://github.com/SameerAlSahab/Hackintosh-Nvidia-RTX">The weird Mac (Windows PC)</a></td>
-<td>Full stable MacOS (Sequoia to Tahoe) with everything working on a fully unsupported (AMD Ryzen CPU + NVIDIA RTX GPU [MAC HATES THEM]) with the performance similar to Mac M2 or M3 in most cases (Perfect for me as I can make iOS apps with zero dollar budget).</td>
+<td><a href="https://github.com/SameerAlSahab/Hackintosh-Nvidia-RTX">The Weird Mac (Windows PC)</a></td>
+<td>Full stable macOS (Sequoia to Tahoe) with everything working on a fully unsupported setup (AMD Ryzen CPU + NVIDIA RTX GPU — Mac hates them), with performance similar to an M2 or M3 Mac in most cases. Perfect for building iOS apps on a zero-dollar budget.</td>
 </tr>
 <tr>
 <td><a href="https://github.com/SameerAlSahab/YTMusicReadme">YTMusicReadme</a></td>
-<td>GitHub readme music widget with album art, artist, and playing animations. Clicking it redirects to the music link. Make yours from <a href="https://ytmusicreadme.vercel.app/">ytmusicreadme.vercel.app</a>.</td>
+<td>GitHub README music widget with album art, artist, and playing animations. Clicking it redirects to the music link. Make your own at <a href="https://ytmusicreadme.vercel.app/">ytmusicreadme.vercel.app</a>.</td>
 </tr>
 <tr>
 <td><a href="https://github.com/SameerAlSahab/DolbyAtmosForEveryone">DolbyAtmosForEveryone</a></td>
-<td>Dolby Atmos driver + Control App for PCs and laptops that don't officially ship with it.</td>
+<td>Dolby Atmos driver + control app for PCs and laptops that don't officially ship with it.</td>
 </tr>
 </table>
 
-
-
-## Apps 
+### Apps
 
 <table width="820" cellpadding="10" cellspacing="0" border="1">
 <colgroup>
@@ -177,8 +186,8 @@ Open source is where I spend most of my time. I build meaningful tools, firmware
 </colgroup>
 <tr><th align="left">Project</th><th align="left">Description</th></tr>
 <tr>
-<td><a href="https://github.com/SameerAlSahab/East-West-University-Portal-App">EWUPortalApp (500+ Students lovi'n this)!</a></td>
-<td>An unofficial, all-in-one Android app for East West University students. Features smart class schedules with PDF export, local reminders, hidden faculty names, section, seats and email lookups, CGPA & scholarship calculators, an assignment cover generator, an exam focus mode, an on-device watermark-free document scanner with OCR, and full offline support with Material You design.</td>
+<td><a href="https://github.com/SameerAlSahab/East-West-University-Portal-App">EWUPortalApp (500+ students loving it!)</a></td>
+<td>An unofficial, all-in-one Android app for East West University students. Features smart class schedules with PDF export, local reminders, hidden faculty names/section/seats and email lookups, CGPA &amp; scholarship calculators, an assignment cover generator, an exam focus mode, an on-device watermark-free document scanner with OCR, and full offline support with Material You design.</td>
 </tr>
 <tr>
 <td><a href="https://github.com/SameerAlSahab/AwesomeAWidgets">AwesomeAndroWidgets</a></td>
@@ -186,16 +195,12 @@ Open source is where I spend most of my time. I build meaningful tools, firmware
 </tr>
 </table>
 
-*And more....*
+*And more...*
 
-##
-That was a little bit about myself. Btw I do a lot more stuff in my own world.
-
+That was a little bit about myself. Btw, I do a lot more stuff in my own world.
 
 <div align="center">
   <img src="./assets/divider.svg" width="100%" alt="" />
 </div>
 
-
-
-// TODO: I will add some new projects soooon!
+<!-- TODO: I will add some new projects soooon! -->
