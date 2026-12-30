@@ -3,21 +3,22 @@
 
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=FF1493&center=true&vCenter=true&width=800&lines=Android+%2F+AOSP+ROM+%26+Firmware+Developer+%E2%9A%A1;Hardware+Security+%26+Reverse+Engineering+%F0%9F%91%A8%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB;Bringing+macOS+to+Every+Machine+%C2%B7+XNU+%26+OpenCore+Development;Welcome+to+my+mad+world%21+%F0%9F%92%8E" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=3000&pause=900&color=FF1493&center=true&vCenter=true&width=800&lines=%E2%97%86+AOSP+%E2%97%86+Android+ROM+%26+Firmware+Developer+%E2%9A%A1;%E2%97%96+Decompiling+Stuffs+%26+Reverse+Engineering+%E2%9C%A6;%E2%97%96+Bringing+macOS+to+Every+Machine+%C2%B7+XNU+%26+OpenCore+Development;%E2%97%96+Student+%E2%97%86+Learner+%26+Independent+Developer;%E2%97%86+Open+to+Internship+Opportunities+%F0%9F%92%8E" alt="Typing animation" />
 </p>
 
 
 𝙽𝚒𝚌𝚎 𝚝𝚘 𝚖𝚎𝚎𝚝 𝚢𝚘𝚞. 𝙸'𝚖 **𝚂𝚊𝚖𝚎𝚎𝚛 𝙰𝚕 𝚂𝚊𝚑𝚊𝚋** (/𝚜𝚊ˈ𝚖𝚒ɾ 𝚊𝚕 𝚜𝚊ˈ𝚑𝚊𝚋/) — 𝚊 𝙲𝚘𝚖𝚙𝚞𝚝𝚎𝚛 𝚂𝚌𝚒𝚎𝚗𝚌𝚎 𝚞𝚗𝚍𝚎𝚛𝚐𝚛𝚊𝚍𝚞𝚊𝚝𝚎 𝚊𝚝 **𝙴𝚊𝚜𝚝 𝚆𝚎𝚜𝚝 𝚄𝚗𝚒𝚟𝚎𝚛𝚜𝚒𝚝𝚢, 𝙱𝚊𝚗𝚐𝚕𝚊𝚍𝚎𝚜𝚑**. 𝚈𝚎𝚜, 𝚊𝚗𝚘𝚝𝚑𝚎𝚛 𝙲𝚂𝙴 𝚜𝚝𝚞𝚍𝚎𝚗𝚝. 𝙸 𝚍𝚘𝚗'𝚝 𝚋𝚎𝚕𝚒𝚎𝚟𝚎 𝙰𝚛𝚌𝚑 𝚖𝚊𝚔𝚎𝚜 𝚢𝚘𝚞 𝚊 𝚐𝚘𝚘𝚍 𝚍𝚎𝚟𝚎𝚕𝚘𝚙𝚎𝚛. <u>𝙰𝚕𝚝𝚑𝚘𝚞𝚐𝚑, 𝚒𝚝 𝚍𝚘𝚎𝚜, 𝚋𝚝𝚠!</u>
 
-Open source is where I spend most of my time.
+𝖮𝗉𝖾𝗇 𝗌𝗈𝗎𝗋𝖼𝖾 𝗂𝗌 𝗐𝗁𝖾𝗋𝖾 𝖨 𝗌𝗉𝖾𝗇𝖽 𝗆𝗈𝗌𝗍 𝗈𝖿 𝗆𝗒 𝗍𝗂𝗆𝖾.
 
-I believe in <i>« La perfection n'existe pas — seulement la prochaine itération. »</i>.
+I believe in <i>« ̲L̲a̲ ̲p̲̲e̲̲r̲̲f̲̲e̲̲c̲̲t̲̲i̲̲o̲̲n̲ ̲n̲'̲e̲̲x̲̲i̲̲s̲̲t̲̲e̲ ̲p̲a̲̲s̲ — ̲s̲̲e̲̲u̲̲l̲̲e̲̲m̲̲e̲̲n̲̲t̲ ̲l̲a̲ ̲p̲̲r̲̲o̲̲c̲̲h̲a̲̲i̲̲n̲̲e̲ ̲i̲̲t̲é̲r̲a̲̲t̲̲i̲̲o̲̲n̲. »</i>.
+
 
 <div align="center">
   <img src="./assets/divider.svg" width="100%" alt="" />
 </div>
 
-<h2 align="center">Let's connect? 🤝</h2>
+<h2 align="center">𝙻𝚎𝚝'𝚜 𝚌𝚘𝚗𝚗𝚎𝚌𝚝? 🤝</h2>
 
 <p align="center">
   <s>Don't DM me, I am pretty busy.</s> 𝙹𝚞𝚜𝚝 𝚔𝚒𝚍𝚍𝚒𝚗𝚐, 𝚢𝚘𝚞 𝚝𝚑𝚘𝚞𝚐𝚑𝚝 𝚝𝚑𝚊𝚝! 𝙸'𝚖 𝚊𝚕𝚠𝚊𝚢𝚜 𝚏𝚛𝚎𝚎. 𝙵𝚎𝚎𝚕 𝚏𝚛𝚎𝚎 𝚝𝚘 𝚛𝚎𝚊𝚌𝚑 𝚘𝚞𝚝!
@@ -58,7 +59,7 @@ I believe in <i>« La perfection n'existe pas — seulement la prochaine itérat
   <img src="./assets/divider.svg" width="100%" alt="" />
 </div>
 
-<h2 align="center">Analytics ⚙️</h2>
+<h2 align="center">𝙰𝚗𝚊𝚕𝚢𝚝𝚒𝚌𝚜 ⚙️</h2>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=SameerAlSahab&label=PROFILE+VIEWS&color=FF1493&style=for-the-badge" alt="Profile views" />
@@ -89,7 +90,7 @@ I believe in <i>« La perfection n'existe pas — seulement la prochaine itérat
   <img src="./assets/divider.svg" width="100%" alt="" />
 </div>
 
-## Projects 🛠️ (300K+ Users base)
+## 𝙿𝚛𝚘𝚓𝚎𝚌𝚝𝚜 🛠️ (300K+ Users base)
 
 | Project |
 |:---|
@@ -110,7 +111,7 @@ I believe in <i>« La perfection n'existe pas — seulement la prochaine itérat
 
 *And more...*
 
-That was a little bit about myself. Btw, I do a lot more stuff in my own world.
+ ̷T̷̷h̷̷a̷̷t̷ ̷w̷̷a̷̷s̷ ̷a̷ ̷l̷̷i̷̷t̷̷t̷̷l̷̷e̷ ̷b̷̷i̷̷t̷ ̷a̷̷b̷̷o̷̷u̷̷t̷ ̷m̷̷y̷̷s̷̷e̷̷l̷̷f̷. ̷B̷̷t̷̷w̷, ̷I̷ ̷d̷̷o̷ ̷a̷ ̷l̷̷o̷̷t̷ ̷m̷̷o̷̷r̷̷e̷ ̷s̷̷t̷̷u̷̷f̷̷f̷ ̷i̷̷n̷ ̷m̷̷y̷ ̷o̷̷w̷̷n̷ ̷w̷̷o̷̷r̷̷l̷̷d̷.
 
 <div align="center">
   <img src="./assets/divider.svg" width="100%" alt="" />
