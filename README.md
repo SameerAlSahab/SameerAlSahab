@@ -7,17 +7,7 @@
 </p>
 
 
-<p align="center">
-  <a href="https://www.sameeralsahab.me/">
-    <img
-      src="https://github.com/SameerAlSahab/SameerAlSahab/raw/2026-undergraduate/readme-res/git_footer.jpg"
-      alt="Sameer Al Sahab Footer"
-      height="145" />
-  </a>
-</p>
-
-
-Nice to meet you. I'm **Sameer Al Sahab** (/saˈmiɾ al saˈhab/) — a Computer Science undergraduate at **East West University, Bangladesh**. Yes, another CSE student. I don't believe Arch makes you a good developer. <u>Although, it does, btw!</u>
+𝙽𝚒𝚌𝚎 𝚝𝚘 𝚖𝚎𝚎𝚝 𝚢𝚘𝚞. 𝙸'𝚖 **𝚂𝚊𝚖𝚎𝚎𝚛 𝙰𝚕 𝚂𝚊𝚑𝚊𝚋** (/𝚜𝚊ˈ𝚖𝚒ɾ 𝚊𝚕 𝚜𝚊ˈ𝚑𝚊𝚋/) — 𝚊 𝙲𝚘𝚖𝚙𝚞𝚝𝚎𝚛 𝚂𝚌𝚒𝚎𝚗𝚌𝚎 𝚞𝚗𝚍𝚎𝚛𝚐𝚛𝚊𝚍𝚞𝚊𝚝𝚎 𝚊𝚝 **𝙴𝚊𝚜𝚝 𝚆𝚎𝚜𝚝 𝚄𝚗𝚒𝚟𝚎𝚛𝚜𝚒𝚝𝚢, 𝙱𝚊𝚗𝚐𝚕𝚊𝚍𝚎𝚜𝚑**. 𝚈𝚎𝚜, 𝚊𝚗𝚘𝚝𝚑𝚎𝚛 𝙲𝚂𝙴 𝚜𝚝𝚞𝚍𝚎𝚗𝚝. 𝙸 𝚍𝚘𝚗'𝚝 𝚋𝚎𝚕𝚒𝚎𝚟𝚎 𝙰𝚛𝚌𝚑 𝚖𝚊𝚔𝚎𝚜 𝚢𝚘𝚞 𝚊 𝚐𝚘𝚘𝚍 𝚍𝚎𝚟𝚎𝚕𝚘𝚙𝚎𝚛. <u>𝙰𝚕𝚝𝚑𝚘𝚞𝚐𝚑, 𝚒𝚝 𝚍𝚘𝚎𝚜, 𝚋𝚝𝚠!</u>
 
 Open source is where I spend most of my time.
 
@@ -30,7 +20,7 @@ I believe in <i>« La perfection n'existe pas — seulement la prochaine itérat
 <h2 align="center">Let's connect? 🤝</h2>
 
 <p align="center">
-  <s>Don't DM me, I am pretty busy.</s> Just kidding, you thought that! I'm always free. Feel free to reach out!
+  <s>Don't DM me, I am pretty busy.</s> 𝙹𝚞𝚜𝚝 𝚔𝚒𝚍𝚍𝚒𝚗𝚐, 𝚢𝚘𝚞 𝚝𝚑𝚘𝚞𝚐𝚑𝚝 𝚝𝚑𝚊𝚝! 𝙸'𝚖 𝚊𝚕𝚠𝚊𝚢𝚜 𝚏𝚛𝚎𝚎. 𝙵𝚎𝚎𝚕 𝚏𝚛𝚎𝚎 𝚝𝚘 𝚛𝚎𝚊𝚌𝚑 𝚘𝚞𝚝!
 </p>
 
 <div align="center">
@@ -113,7 +103,7 @@ I believe in <i>« La perfection n'existe pas — seulement la prochaine itérat
 | **[AppsPorter](https://github.com/SameerAlSahab/AppsPorter)**<br>Tool for porting OEM-specific apps to every device, e.g. Samsung, OnePlus, MIUI/HyperOS, Motorola, ZUI & more. |
 | **[The Poor Student's MacBook](https://github.com/SameerAlSahab/HP-Elitebook-1030-G2-X360-Hackingtosh-EFI)**<br>Full stable macOS (Catalina to Tahoe) with everything working on a cheap HP laptop, with performance similar to a MacBook Air 2019. |
 | **[The Weird Mac (Windows PC)](https://github.com/SameerAlSahab/Hackintosh-Nvidia-RTX)**<br>Full stable macOS (Sequoia to Tahoe) with everything working on a fully unsupported setup (AMD Ryzen CPU + NVIDIA RTX GPU — Mac hates them), with performance similar to an M2 or M3 Mac in most cases. Perfect for building iOS apps on a zero-dollar budget. |
-| **[YTMusicReadme](https://github.com/SameerAlSahab/YTMusicReadme)**<br>GitHub README music widget with album art, artist, and playing animations. Clicking it redirects to the music link. Make your own at [ytmusicreadme.vercel.app](https://ytmusicreadme.vercel.app/). |
+| **[YTMusicReadme](https://github.com/SameerAlSahab/YTMusicReadme)**<br>GitHub README music widget with album art, artist, and playing animations. Clicking it redirects to the music link. Make your own at [YTMusicReadme](https://ytmusicreadme.vercel.app/). |
 | **[DolbyAtmosForEveryone](https://github.com/SameerAlSahab/DolbyAtmosForEveryone)**<br>Dolby Atmos driver + control app for PCs and laptops that don't officially ship with it. |
 | **[EWUPortalApp (500+ students loving it!)](https://github.com/SameerAlSahab/East-West-University-Portal-App)**<br>An unofficial, all-in-one Android app for East West University students. Features smart class schedules with PDF export, local reminders, hidden faculty names/section/seats and email lookups, CGPA & scholarship calculators, an assignment cover generator, an exam focus mode, an on-device watermark-free document scanner with OCR, and full offline support with Material You design. |
 | **[AwesomeAndroWidgets](https://github.com/SameerAlSahab/AwesomeAWidgets)**<br>All 26 special interactive widgets from NothingPhone and OxygenOS, ported to work on every device in any launcher, with a custom weather and settings controller app, PhoneAway logic (distraction limit), a snake game, and quotes. |
