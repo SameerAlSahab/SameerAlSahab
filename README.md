@@ -11,7 +11,7 @@
 
 𝖮𝗉𝖾𝗇 𝗌𝗈𝗎𝗋𝖼𝖾 𝗂𝗌 𝗐𝗁𝖾𝗋𝖾 𝖨 𝗌𝗉𝖾𝗇𝖽 𝗆𝗈𝗌𝗍 𝗈𝖿 𝗆𝗒 𝗍𝗂𝗆𝖾.
 
-I believe in <i>« ̲L̲a̲ ̲p̲̲e̲̲r̲̲f̲̲e̲̲c̲̲t̲̲i̲̲o̲̲n̲ ̲n̲'̲e̲̲x̲̲i̲̲s̲̲t̲̲e̲ ̲p̲a̲̲s̲ — ̲s̲̲e̲̲u̲̲l̲̲e̲̲m̲̲e̲̲n̲̲t̲ ̲l̲a̲ ̲p̲̲r̲̲o̲̲c̲̲h̲a̲̲i̲̲n̲̲e̲ ̲i̲̲t̲é̲r̲a̲̲t̲̲i̲̲o̲̲n̲. »</i>.
+I believe in << 𝙻̲𝚊̲ ̲𝚙̲̲𝚎̲̲𝚛̲̲𝚏̲̲𝚎̲̲𝚌̲̲𝚝̲̲𝚒̲̲𝚘̲̲𝚗̲ ̲𝚗̲'̲𝚎̲̲𝚡̲̲𝚒̲̲𝚜̲̲𝚝̲̲𝚎̲ ̲𝚙̲𝚊̲̲𝚜̲ — ̲𝚜̲̲𝚎̲̲𝚞̲̲𝚕̲̲𝚎̲̲𝚖̲̲𝚎̲̲𝚗̲̲𝚝̲ ̲𝚕̲𝚊̲ ̲𝚙̲̲𝚛̲̲𝚘̲̲𝚌̲̲𝚑̲𝚊̲̲𝚒̲̲𝚗̲̲𝚎̲ ̲𝚒̲̲𝚝̲é̲𝚛̲𝚊̲̲𝚝̲̲𝚒̲̲𝚘̲̲𝚗̲. >>
 
 
 <div align="center">
@@ -92,24 +92,47 @@ I believe in <i>« ̲L̲a̲ ̲p̲̲e̲̲r̲̲f̲̲e̲̲c̲̲t̲̲i̲̲o̲̲n̲ �
 
 ## 𝙿𝚛𝚘𝚓𝚎𝚌𝚝𝚜 🛠️ (300K+ Users base)
 
+### Android & ROMs
 | Project |
 |:---|
-| **[HydraESP — ProjectHydra](https://github.com/SameerAlSahab/ESP32-Deauther)**<br>Flagship Wi-Fi and Bluetooth penetration testing firmware for ESP32. Built for security research and network analysis. My most underrated project, which deserves more recognition. |
-| **[META-Verse](https://github.com/SameerAlSahab/META-Verse)**<br>A modern payload for newer Android devices (tested on Galaxy S24 Ultra) that pulls personal files like photos, contacts, mail, and SMS from a victim device. (Showcase / educational demonstration) |
-| **[AstroROM S24 Ultra Port for Galaxy S20 5G](https://xdaforums.com/t/rom-oneui-7-s24u-port-ai-astrorom-for-galaxy-s20-5g-snapdragon.4673866/)**<br>Full OneUI 7 port with Galaxy AI features for the Galaxy S20 5G Snapdragon variant. |
-| **[AstroROM S25 Ultra for Galaxy S23 Ultra](https://xdaforums.com/t/rom-16-s918b-astrorom-2-0-5-for-galaxy-s23-ultra.4773024/)**<br>Galaxy S25 Ultra features ported to the Galaxy S23 Ultra. |
-| **[AstroROM OneUI 8 Port for Galaxy S20 Series](https://xdaforums.com/t/astro-os-rom-oneui-8-0-galaxy-s20-series-snapdragon-s23-ultra-port-version-4-0-0-ai-port-camera-enhancements-optimize-stable.4786250/)**<br>Full OneUI 8 port with Galaxy AI features for the Galaxy S20 series. |
-| **[AstroROM OneUI 8 for S21 Series](https://xdaforums.com/t/rom-16-oneui8-snapdragon-astrorom-2-1-spring-for-galaxy-s21-series.4801407/)**<br>Galaxy S25 Ultra features ported to the Galaxy S21 series. |
-| **<a href="https://github.com/SameerAlSahab/ProjectAstro">ProjectAstro [Script-based ROM Builder]</a>**<br>Script-based ROM patcher. Downloads firmware, applies OTA, patches, and builds a flashable zip for supported devices. |
-| **[AppsPorter](https://github.com/SameerAlSahab/AppsPorter)**<br>Tool for porting OEM-specific apps to every device, e.g. Samsung, OnePlus, MIUI/HyperOS, Motorola, ZUI & more. |
-| **[The Poor Student's MacBook](https://github.com/SameerAlSahab/HP-Elitebook-1030-G2-X360-Hackingtosh-EFI)**<br>Full stable macOS (Catalina to Tahoe) with everything working on a cheap HP laptop, with performance similar to a MacBook Air 2019. |
-| **[The Weird Mac (Windows PC)](https://github.com/SameerAlSahab/Hackintosh-Nvidia-RTX)**<br>Full stable macOS (Sequoia to Tahoe) with everything working on a fully unsupported setup (AMD Ryzen CPU + NVIDIA RTX GPU — Mac hates them), with performance similar to an M2 or M3 Mac in most cases. Perfect for building iOS apps on a zero-dollar budget. |
-| **[YTMusicReadme](https://github.com/SameerAlSahab/YTMusicReadme)**<br>GitHub README music widget with album art, artist, and playing animations. Clicking it redirects to the music link. Make your own at [YTMusicReadme](https://ytmusicreadme.vercel.app/). |
-| **[DolbyAtmosForEveryone](https://github.com/SameerAlSahab/DolbyAtmosForEveryone)**<br>Dolby Atmos driver + control app for PCs and laptops that don't officially ship with it. |
-| **[EWUPortalApp (500+ students loving it!)](https://github.com/SameerAlSahab/East-West-University-Portal-App)**<br>An unofficial, all-in-one Android app for East West University students. Features smart class schedules with PDF export, local reminders, hidden faculty names/section/seats and email lookups, CGPA & scholarship calculators, an assignment cover generator, an exam focus mode, an on-device watermark-free document scanner with OCR, and full offline support with Material You design. |
-| **[AwesomeAndroWidgets](https://github.com/SameerAlSahab/AwesomeAWidgets)**<br>All 26 special interactive widgets from NothingPhone and OxygenOS, ported to work on every device in any launcher, with a custom weather and settings controller app, PhoneAway logic (distraction limit), a snake game, and quotes. |
+| **[AstroROM S24 Ultra Port for Galaxy S20 5G](https://xdaforums.com/t/rom-oneui-7-s24u-port-ai-astrorom-for-galaxy-s20-5g-snapdragon.4673866/)** — Full OneUI 7 port with Galaxy AI features for the Galaxy S20 5G Snapdragon variant. |
+| **[AstroROM S25 Ultra for Galaxy S23 Ultra](https://xdaforums.com/t/rom-16-s918b-astrorom-2-0-5-for-galaxy-s23-ultra.4773024/)** — Galaxy S25 Ultra features ported to the Galaxy S23 Ultra. |
+| **[AstroROM OneUI 8 Port for Galaxy S20 Series](https://xdaforums.com/t/astro-os-rom-oneui-8-0-galaxy-s20-series-snapdragon-s23-ultra-port-version-4-0-0-ai-port-camera-enhancements-optimize-stable.4786250/)** — Full OneUI 8 port with Galaxy AI features for the Galaxy S20 series. |
+| **[AstroROM OneUI 8 for S21 Series](https://xdaforums.com/t/rom-16-oneui8-snapdragon-astrorom-2-1-spring-for-galaxy-s21-series.4801407/)** — Galaxy S25 Ultra features ported to the Galaxy S21 series. |
+| **<a href="https://github.com/SameerAlSahab/ProjectAstro">ProjectAstro [Script-based ROM Builder]</a>** — Script-based ROM patcher. Downloads firmware, applies OTA, patches, and builds a flashable zip for supported devices. |
+| **[AppsPorter](https://github.com/SameerAlSahab/AppsPorter)** — Tool for porting OEM-specific apps to every device, e.g. Samsung, OnePlus, MIUI/HyperOS, Motorola, ZUI & more. |
+
+### Ports
+| Project |
+|:---|
+| **[DolbyAtmosForEveryone](https://github.com/SameerAlSahab/DolbyAtmosForEveryone)** — Dolby Atmos driver + control app for PCs and laptops that don't officially ship with it. |
+| **[AwesomeAndroWidgets](https://github.com/SameerAlSahab/AwesomeAWidgets)** — All 26 special interactive widgets from NothingPhone and OxygenOS, ported to work on every device in any launcher, with a custom weather and settings controller app, PhoneAway logic (distraction limit), a snake game, and quotes. |
+
+### Security & Reverse Engineering
+| Project |
+|:---|
+| **[HydraESP — ProjectHydra](https://github.com/SameerAlSahab/ESP32-Deauther)** — Flagship Wi-Fi and Bluetooth penetration testing firmware for ESP32. Built for security research and network analysis. My most underrated project, which deserves more recognition. |
+| **[META-Verse](https://github.com/SameerAlSahab/META-Verse)** — A modern payload for newer Android devices (tested on Galaxy S24 Ultra) that pulls personal files like photos, contacts, mail, and SMS from a victim device. (Showcase / educational demonstration) |
+
+### macOS / Hackintosh
+| Project |
+|:---|
+| **[The Poor Student's MacBook](https://github.com/SameerAlSahab/HP-Elitebook-1030-G2-X360-Hackingtosh-EFI)** — Full stable macOS (Catalina to Tahoe) with everything working on a cheap HP laptop, with performance similar to a MacBook Air 2019. |
+| **[The Weird Mac (Windows PC)](https://github.com/SameerAlSahab/Hackintosh-Nvidia-RTX)** — Full stable macOS (Sequoia to Tahoe) with everything working on a fully unsupported setup (AMD Ryzen CPU + NVIDIA RTX GPU — Mac hates them), with performance similar to an M2 or M3 Mac in most cases. Perfect for building iOS apps on a zero-dollar budget. |
+
+### Side Projects
+| Project |
+|:---|
+| **[YTMusicReadme](https://github.com/SameerAlSahab/YTMusicReadme)** — GitHub README music widget with album art, artist, and playing animations. Clicking it redirects to the music link. Make your own at [YTMusicReadme](https://ytmusicreadme.vercel.app/). |
+
+### Apps
+| Project |
+|:---|
+| **[EWUPortalApp (500+ students loving it!)](https://github.com/SameerAlSahab/East-West-University-Portal-App)** — An unofficial, all-in-one Android app for East West University students. Features smart class schedules with PDF export, local reminders, hidden faculty names/section/seats and email lookups, CGPA & scholarship calculators, an assignment cover generator, an exam focus mode, an on-device watermark-free document scanner with OCR, and full offline support with Material You design. |
+| **[HP-MacHelper](https://github.com/SameerAlSahab/HP-MacHelper)** — A mac app which adds realtime touchscreen rotation support with rotation lock and smooth rotate, Ambient light sensor and Face IR Scanner (IR Windows hello camera), and HP WMI drivers support to MacOS Hackintosh systems for Windows laptops.  |
 
 *And more...*
+
 
  ̷T̷̷h̷̷a̷̷t̷ ̷w̷̷a̷̷s̷ ̷a̷ ̷l̷̷i̷̷t̷̷t̷̷l̷̷e̷ ̷b̷̷i̷̷t̷ ̷a̷̷b̷̷o̷̷u̷̷t̷ ̷m̷̷y̷̷s̷̷e̷̷l̷̷f̷. ̷B̷̷t̷̷w̷, ̷I̷ ̷d̷̷o̷ ̷a̷ ̷l̷̷o̷̷t̷ ̷m̷̷o̷̷r̷̷e̷ ̷s̷̷t̷̷u̷̷f̷̷f̷ ̷i̷̷n̷ ̷m̷̷y̷ ̷o̷̷w̷̷n̷ ̷w̷̷o̷̷r̷̷l̷̷d̷.
 
