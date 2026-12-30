@@ -1,11 +1,9 @@
-## ٱلسَّلَامُ عَلَيْكُمْ 👋
-
 <p align="center">
   <a href="https://www.sameeralsahab.me/">
     <img
       src="https://github.com/SameerAlSahab/SameerAlSahab/raw/2026-undergraduate/readme-res/git_footer.jpg"
-      alt="Sameer Al Sahab Footer"
-      height="165" />
+      alt="Sameer Al Sahab"
+      width="100%" />
   </a>
 </p>
 
@@ -13,9 +11,23 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=FF1493&center=true&vCenter=true&width=800&lines=Android+%2F+AOSP+ROM+%26+Firmware+Developer+%E2%9A%A1;Hardware+Security+%26+Reverse+Engineering+%F0%9F%91%A8%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB;Bringing+macOS+to+Every+Machine+%C2%B7+XNU+%26+OpenCore+Development;Welcome+to+my+mad+world%21+%F0%9F%92%8E" alt="Typing animation" />
 </p>
 
+<p align="center">
+  <sub><i>« La perfection n'existe pas — seulement la prochaine itération. »</i></sub><br/>
+  <sub>— Perfection doesn't exist, only the next iteration.</sub>
+</p>
+
 Nice to meet you. I'm **Sameer Al Sahab** (/saˈmiɾ al saˈhab/) — a Computer Science undergraduate at **East West University, Bangladesh**. Yes, another CSE student. I don't believe Arch makes you a good developer. <u>Although, it does, btw!</u>
 
 Open source is where I spend most of my time. I build meaningful tools, firmware projects, Android, Windows and Linux utilities, and automation scripts because sharing knowledge is more meaningful than keeping it locked away.
+
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</div>
+
+<h2 align="center">⚙️ Tech I Work With</h2>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,kotlin,androidstudio,c,cpp,python,bash,linux,arch,git,github,html,css,js,swift,figma&theme=dark&perline=8" alt="Tech stack" />
+</p>
 
 <div align="center">
   <img src="./assets/divider.svg" width="100%" alt="" />
@@ -29,30 +41,30 @@ Open source is where I spend most of my time. I build meaningful tools, firmware
 <div align="center">
   <p>
     <a href="https://github.com/SameerAlSahab">
-      <img src="https://img.shields.io/badge/GITHUB-111111?style=for-the-badge&logo=github&logoColor=E5E5E5" alt="GitHub" />
+      <img src="https://img.shields.io/badge/GITHUB-131118?style=for-the-badge&logo=github&logoColor=FF1493" alt="GitHub" />
     </a>
     <a href="https://www.sameeralsahab.me">
-      <img src="https://img.shields.io/badge/WEBSITE-111111?style=for-the-badge&logo=googlechrome&logoColor=E5E5E5" alt="Website" />
+      <img src="https://img.shields.io/badge/WEBSITE-131118?style=for-the-badge&logo=googlechrome&logoColor=FF1493" alt="Website" />
     </a>
     <a href="mailto:sameeralsahab@proton.me">
-      <img src="https://img.shields.io/badge/PROTON_MAIL-111111?style=for-the-badge&logo=protonmail&logoColor=E5E5E5" alt="Proton Mail" />
+      <img src="https://img.shields.io/badge/PROTON_MAIL-131118?style=for-the-badge&logo=protonmail&logoColor=FF1493" alt="Proton Mail" />
     </a>
     <a href="https://xdaforums.com/m/sameer-al-sahab.12550923/">
-      <img src="https://img.shields.io/badge/XDA_FORUMS-111111?style=for-the-badge&logo=xda-developers&logoColor=E5E5E5" alt="XDA Forums" />
+      <img src="https://img.shields.io/badge/XDA_FORUMS-131118?style=for-the-badge&logo=xda-developers&logoColor=FF1493" alt="XDA Forums" />
     </a>
     <a href="https://www.youtube.com/@sameeralsahab">
-      <img src="https://img.shields.io/badge/YOUTUBE-111111?style=for-the-badge&logo=youtube&logoColor=E5E5E5" alt="YouTube" />
+      <img src="https://img.shields.io/badge/YOUTUBE-131118?style=for-the-badge&logo=youtube&logoColor=FF1493" alt="YouTube" />
     </a>
   </p>
   <p>
     <a href="https://t.me/astroromofficial">
-      <img src="https://img.shields.io/badge/ASTRO_DEVELOPERS-5C1111?style=for-the-badge&logo=telegram&logoColor=E5E5E5" alt="Astro Developers" />
+      <img src="https://img.shields.io/badge/ASTRO_DEVELOPERS-131118?style=for-the-badge&logo=telegram&logoColor=FF1493" alt="Astro Developers" />
     </a>
     <a href="https://t.me/apcports2">
-      <img src="https://img.shields.io/badge/ANDROID_PORTS_CLOUD-5C1111?style=for-the-badge&logo=android&logoColor=E5E5E5" alt="Android Ports Cloud" />
+      <img src="https://img.shields.io/badge/ANDROID_PORTS_CLOUD-131118?style=for-the-badge&logo=android&logoColor=FF1493" alt="Android Ports Cloud" />
     </a>
     <a href="https://t.me/IshiharaROM">
-      <img src="https://img.shields.io/badge/ISHI_DEVS_(DEPRECATED)-1F1F1F?style=for-the-badge&logo=telegram&logoColor=6B7280" alt="Ishi Devs Deprecated" />
+      <img src="https://img.shields.io/badge/ISHI_DEVS_(DEPRECATED)-131118?style=for-the-badge&logo=telegram&logoColor=6B7280" alt="Ishi Devs Deprecated" />
     </a>
   </p>
 </div>
@@ -64,7 +76,7 @@ Open source is where I spend most of my time. I build meaningful tools, firmware
 <h2 align="center">Analytics ⚙️</h2>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=SameerAlSahab&label=PROFILE+VIEWS&color=5c1111&style=for-the-badge" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=SameerAlSahab&label=PROFILE+VIEWS&color=FF1493&style=for-the-badge" alt="Profile views" />
 </p>
 
 <table align="center">
@@ -73,9 +85,17 @@ Open source is where I spend most of my time. I build meaningful tools, firmware
 <a href="https://www.githubstats.tech"><img alt="SameerAlSahab's GitHub Stats" src="https://www.githubstats.tech/api/card?username=SameerAlSahab&theme=retro-synth&size=small&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=1&show_issues=0&show_contributed=0&show_year=0&show_top_repo=0&show_profile=1&show_top_percent=1&contrib_stars=1" /></a>
 </td>
 <td align="center" valign="middle">
+<a href="https://github.com/ashutosh00710/github-readme-activity-graph"><img alt="Activity graph" width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=SameerAlSahab&bg_color=0d0d0d&color=FF1493&line=FF1493&point=ffffff&area=true&hide_border=true" /></a>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle">
 <a href="https://gitranks.com/profile/SameerAlSahab"><img alt="Global rank" src="https://gitranks.com/badge/user/SameerAlSahab/rank.svg" /></a>
 <br>
 <a href="https://gitranks.com/profile/SameerAlSahab/country"><img alt="Bangladesh rank" src="https://gitranks.com/badge/user/SameerAlSahab/rank.svg?scope=country" /></a>
+</td>
+<td align="center" valign="middle">
+<a href="https://github.com/DenverCoder1/github-readme-streak-stats"><img alt="Streak stats" src="https://github-readme-streak-stats.herokuapp.com/?user=SameerAlSahab&theme=dark&hide_border=true&background=0D0D0D&ring=FF1493&fire=FF1493&currStreakLabel=FF1493" /></a>
 </td>
 </tr>
 </table>
@@ -202,5 +222,7 @@ That was a little bit about myself. Btw, I do a lot more stuff in my own world.
 <div align="center">
   <img src="./assets/divider.svg" width="100%" alt="" />
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D0D,50:5C1133,100:FF1493&height=120&section=footer" width="100%" />
 
 <!-- TODO: I will add some new projects soooon! -->
