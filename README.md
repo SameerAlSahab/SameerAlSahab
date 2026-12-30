@@ -1,18 +1,21 @@
 
-## Hi! Welcome to the noob's profile. 👋
+## 𝓗𝓲! 𝓦𝓮𝓵𝓬𝓸𝓶𝓮 𝓽𝓸 𝓶𝔂 𝓵𝓲𝓽𝓽𝓵𝓮 𝓹𝓻𝓸𝓯𝓲𝓵𝓮. 👋 
+
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=FF1493&center=true&vCenter=true&width=800&lines=Android+%2F+AOSP+ROM+%26+Firmware+Developer+%E2%9A%A1;Hardware+Security+%26+Reverse+Engineering+%F0%9F%91%A8%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB;Bringing+macOS+to+Every+Machine+%C2%B7+XNU+%26+OpenCore+Development;Welcome+to+my+mad+world%21+%F0%9F%92%8E" alt="Typing animation" />
+</p>
+
 
 <p align="center">
   <a href="https://www.sameeralsahab.me/">
     <img
       src="https://github.com/SameerAlSahab/SameerAlSahab/raw/2026-undergraduate/readme-res/git_footer.jpg"
       alt="Sameer Al Sahab Footer"
-      height="125" />
+      height="145" />
   </a>
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=FF1493&center=true&vCenter=true&width=800&lines=Android+%2F+AOSP+ROM+%26+Firmware+Developer+%E2%9A%A1;Hardware+Security+%26+Reverse+Engineering+%F0%9F%91%A8%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB;Bringing+macOS+to+Every+Machine+%C2%B7+XNU+%26+OpenCore+Development;Welcome+to+my+mad+world%21+%F0%9F%92%8E" alt="Typing animation" />
-</p>
 
 Nice to meet you. I'm **Sameer Al Sahab** (/saˈmiɾ al saˈhab/) — a Computer Science undergraduate at **East West University, Bangladesh**. Yes, another CSE student. I don't believe Arch makes you a good developer. <u>Although, it does, btw!</u>
 
@@ -96,7 +99,7 @@ I believe in <i>« La perfection n'existe pas — seulement la prochaine itérat
   <img src="./assets/divider.svg" width="100%" alt="" />
 </div>
 
-## Projects 🛠️
+## Projects 🛠️ (300K+ Users base)
 
 | Project |
 |:---|
@@ -124,7 +127,3 @@ That was a little bit about myself. Btw, I do a lot more stuff in my own world.
 </div>
 
 <!-- TODO: I will add some new projects soooon! -->
-
-<div align="center">
-  <img src="./assets/divider.svg" width="100%" alt="" />
-</div>
