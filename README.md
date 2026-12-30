@@ -6,12 +6,9 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=3000&pause=900&color=FF1493&center=true&vCenter=true&width=800&lines=%E2%97%86+AOSP+%E2%97%86+Android+ROM+%26+Firmware+Developer+%E2%9A%A1;%E2%97%96+Decompiling+Stuffs+%26+Reverse+Engineering+%E2%9C%A6;%E2%97%96+Bringing+macOS+to+Every+Machine+%C2%B7+XNU+%26+OpenCore+Development;%E2%97%96+Student+%E2%97%86+Learner+%26+Independent+Developer;%E2%97%86+Open+to+Internship+Opportunities+%F0%9F%92%8E" alt="Typing animation" />
 </p>
 
-
 𝙽𝚒𝚌𝚎 𝚝𝚘 𝚖𝚎𝚎𝚝 𝚢𝚘𝚞. 𝙸'𝚖 **𝚂𝚊𝚖𝚎𝚎𝚛 𝙰𝚕 𝚂𝚊𝚑𝚊𝚋** (/𝚜𝚊ˈ𝚖𝚒ɾ 𝚊𝚕 𝚜𝚊ˈ𝚑𝚊𝚋/) — 𝚊 𝙲𝚘𝚖𝚙𝚞𝚝𝚎𝚛 𝚂𝚌𝚒𝚎𝚗𝚌𝚎 𝚞𝚗𝚍𝚎𝚛𝚐𝚛𝚊𝚍𝚞𝚊𝚝𝚎 𝚊𝚝 **𝙴𝚊𝚜𝚝 𝚆𝚎𝚜𝚝 𝚄𝚗𝚒𝚟𝚎𝚛𝚜𝚒𝚝𝚢, 𝙱𝚊𝚗𝚐𝚕𝚊𝚍𝚎𝚜𝚑**. 𝚈𝚎𝚜, 𝚊𝚗𝚘𝚝𝚑𝚎𝚛 𝙲𝚂𝙴 𝚜𝚝𝚞𝚍𝚎𝚗𝚝. 𝙸 𝚍𝚘𝚗'𝚝 𝚋𝚎𝚕𝚒𝚎𝚟𝚎 𝙰𝚛𝚌𝚑 𝚖𝚊𝚔𝚎𝚜 𝚢𝚘𝚞 𝚊 𝚐𝚘𝚘𝚍 𝚍𝚎𝚟𝚎𝚕𝚘𝚙𝚎𝚛. <u>𝙰𝚕𝚝𝚑𝚘𝚞𝚐𝚑, 𝚒𝚝 𝚍𝚘𝚎𝚜, 𝚋𝚝𝚠!</u>
 
 𝖮𝗉𝖾𝗇 𝗌𝗈𝗎𝗋𝖼𝖾 𝗂𝗌 𝗐𝗁𝖾𝗋𝖾 𝖨 𝗌𝗉𝖾𝗇𝖽 𝗆𝗈𝗌𝗍 𝗈𝖿 𝗆𝗒 𝗍𝗂𝗆𝖾.
-
-I believe in << 𝙻̲𝚊̲ ̲𝚙̲̲𝚎̲̲𝚛̲̲𝚏̲̲𝚎̲̲𝚌̲̲𝚝̲̲𝚒̲̲𝚘̲̲𝚗̲ ̲𝚗̲'̲𝚎̲̲𝚡̲̲𝚒̲̲𝚜̲̲𝚝̲̲𝚎̲ ̲𝚙̲𝚊̲̲𝚜̲ — ̲𝚜̲̲𝚎̲̲𝚞̲̲𝚕̲̲𝚎̲̲𝚖̲̲𝚎̲̲𝚗̲̲𝚝̲ ̲𝚕̲𝚊̲ ̲𝚙̲̲𝚛̲̲𝚘̲̲𝚌̲̲𝚑̲𝚊̲̲𝚒̲̲𝚗̲̲𝚎̲ ̲𝚒̲̲𝚝̲é̲𝚛̲𝚊̲̲𝚝̲̲𝚒̲̲𝚘̲̲𝚗̲. >>
 
 
 <div align="center">
@@ -92,6 +89,12 @@ I believe in << 𝙻̲𝚊̲ ̲𝚙̲̲𝚎̲̲𝚛̲̲𝚏̲̲𝚎̲̲𝚌̲̲�
 
 ## 𝙿𝚛𝚘𝚓𝚎𝚌𝚝𝚜 🛠️ (300K+ Users base)
 
+
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</div>
+
+
 ### Android & ROMs
 | Project |
 |:---|
@@ -102,11 +105,23 @@ I believe in << 𝙻̲𝚊̲ ̲𝚙̲̲𝚎̲̲𝚛̲̲𝚏̲̲𝚎̲̲𝚌̲̲�
 | **<a href="https://github.com/SameerAlSahab/ProjectAstro">ProjectAstro [Script-based ROM Builder]</a>** — Script-based ROM patcher. Downloads firmware, applies OTA, patches, and builds a flashable zip for supported devices. |
 | **[AppsPorter](https://github.com/SameerAlSahab/AppsPorter)** — Tool for porting OEM-specific apps to every device, e.g. Samsung, OnePlus, MIUI/HyperOS, Motorola, ZUI & more. |
 
+
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</div>
+
+
 ### Ports
 | Project |
 |:---|
 | **[DolbyAtmosForEveryone](https://github.com/SameerAlSahab/DolbyAtmosForEveryone)** — Dolby Atmos driver + control app for PCs and laptops that don't officially ship with it. |
 | **[AwesomeAndroWidgets](https://github.com/SameerAlSahab/AwesomeAWidgets)** — All 26 special interactive widgets from NothingPhone and OxygenOS, ported to work on every device in any launcher, with a custom weather and settings controller app, PhoneAway logic (distraction limit), a snake game, and quotes. |
+
+
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</div>
+
 
 ### Security & Reverse Engineering
 | Project |
@@ -120,18 +135,36 @@ I believe in << 𝙻̲𝚊̲ ̲𝚙̲̲𝚎̲̲𝚛̲̲𝚏̲̲𝚎̲̲𝚌̲̲�
 | **[The Poor Student's MacBook](https://github.com/SameerAlSahab/HP-Elitebook-1030-G2-X360-Hackingtosh-EFI)** — Full stable macOS (Catalina to Tahoe) with everything working on a cheap HP laptop, with performance similar to a MacBook Air 2019. |
 | **[The Weird Mac (Windows PC)](https://github.com/SameerAlSahab/Hackintosh-Nvidia-RTX)** — Full stable macOS (Sequoia to Tahoe) with everything working on a fully unsupported setup (AMD Ryzen CPU + NVIDIA RTX GPU — Mac hates them), with performance similar to an M2 or M3 Mac in most cases. Perfect for building iOS apps on a zero-dollar budget. |
 
+
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</div>
+
+
 ### Side Projects
 | Project |
 |:---|
 | **[YTMusicReadme](https://github.com/SameerAlSahab/YTMusicReadme)** — GitHub README music widget with album art, artist, and playing animations. Clicking it redirects to the music link. Make your own at [YTMusicReadme](https://ytmusicreadme.vercel.app/). |
+
+
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</div>
+
 
 ### Apps
 | Project |
 |:---|
 | **[EWUPortalApp (500+ students loving it!)](https://github.com/SameerAlSahab/East-West-University-Portal-App)** — An unofficial, all-in-one Android app for East West University students. Features smart class schedules with PDF export, local reminders, hidden faculty names/section/seats and email lookups, CGPA & scholarship calculators, an assignment cover generator, an exam focus mode, an on-device watermark-free document scanner with OCR, and full offline support with Material You design. |
 | **[HP-MacHelper](https://github.com/SameerAlSahab/HP-MacHelper)** — A mac app which adds realtime touchscreen rotation support with rotation lock and smooth rotate, Ambient light sensor and Face IR Scanner (IR Windows hello camera), and HP WMI drivers support to MacOS Hackintosh systems for Windows laptops.  |
+| **[krypton](https://github.com/apwlabs/krypton)** — Krypton is a private Android vault for passwords, cards, IDs, links and scanned documents. Everything is encrypted on your phone and each secret is decrypted only when you open it. Special thanks to Team RisingOS for their official collaboration, refined design inspiration, and partnership in making Krypton beautiful and polished.  |
 
 *And more...*
+
+
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</div>
 
 
  ̷T̷̷h̷̷a̷̷t̷ ̷w̷̷a̷̷s̷ ̷a̷ ̷l̷̷i̷̷t̷̷t̷̷l̷̷e̷ ̷b̷̷i̷̷t̷ ̷a̷̷b̷̷o̷̷u̷̷t̷ ̷m̷̷y̷̷s̷̷e̷̷l̷̷f̷. ̷B̷̷t̷̷w̷, ̷I̷ ̷d̷̷o̷ ̷a̷ ̷l̷̷o̷̷t̷ ̷m̷̷o̷̷r̷̷e̷ ̷s̷̷t̷̷u̷̷f̷̷f̷ ̷i̷̷n̷ ̷m̷̷y̷ ̷o̷̷w̷̷n̷ ̷w̷̷o̷̷r̷̷l̷̷d̷.
